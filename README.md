@@ -46,6 +46,9 @@ composer install
 cp .env.example .env
 php artisan passport:keys
 
+php artisan migrate
+php artisan db:seed
+
 npm install
 npm run build
 ```
